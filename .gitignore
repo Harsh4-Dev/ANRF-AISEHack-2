@@ -1,0 +1,40 @@
+# Allowlist: everything stays out of git unless it is named below.
+/*
+
+!/.gitignore
+
+# Documentation
+!/README.md
+!/INSTALL.md
+!/CONFIGURATION.md
+!/ARCHITECTURE.md
+!/DATA-GUIDE.md
+!/CHANGELOG.md
+
+# Main pipeline
+!/pipeline_sub300.py
+!/pipeline_sub300_kaggle.ipynb
+
+# Versioned notebooks
+!/notebook_v3_ndvi.ipynb
+!/notebook_v4_s1.ipynb
+!/notebook_v5_robust.ipynb
+!/notebook_v6_calibrated.ipynb
+!/notebook_v7_final.ipynb
+!/notebook_v8_pipeline_fallback.ipynb
+!/notebook_v9_supervised.ipynb
+!/notebook_v10_dual_ensemble.ipynb
+
+# Other notebooks
+!/notebook_stage1_sentinel2.ipynb
+!/notebook_dense_s2.ipynb
+!/notebook_llp.ipynb
+!/notebook_agrifieldnet_model.ipynb
+!/notebook_capella_rtc.ipynb
+!/notebook_final_ensemble.ipynb
+
+# Scripts
+!/score_predictor.py
+!/make_blend.py
+!/probe_tools.py
+!/probe_kit.py
